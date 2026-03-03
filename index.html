@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LeaseFlow — Rental Management</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="loginPage" class="page-login">
+  <div class="login-hero">
+    <div class="lh-grid"></div>
+    <div class="lh-orb lh-orb-1"></div>
+    <div class="lh-orb lh-orb-2"></div>
+    <div class="lh-orb lh-orb-3"></div>
+    <div class="lh-inner">
+
+      <!-- ✅ LOGO LOCATION 1: Login hero (left dark panel) -->
+      <div class="lh-brand">
+        <div class="brand-mark">
+          <img src="assets/logo.jpg" alt="Logo" style="width:24px;height:24px;object-fit:contain;">
+        </div>
+        <span class="lh-brand-name">LeaseFlow</span>
+      </div>
+
+      <h2 class="lh-headline">Manage your<br><em>properties</em><br>with clarity.</h2>
+      <p class="lh-desc">Track tenants, collect payments, and stay on top of every deadline — all from one clean dashboard.</p>
+      <div class="lh-features">
+        <div class="lhf-item">
+          <div class="lhf-check"><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg></div>
+          <span>Real-time payment tracking</span>
+        </div>
+        <div class="lhf-item">
+          <div class="lhf-check"><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg></div>
+          <span>Automated due date alerts</span>
+        </div>
+        <div class="lhf-item">
+          <div class="lhf-check"><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg></div>
+          <span>Financial reports &amp; insights</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="login-form-panel">
+    <div class="lfp-inner">
+
+      <!-- ✅ LOGO LOCATION 2: Mobile brand (shown on small screens only) -->
+      <div class="lfp-mobile-brand">
+        <div class="brand-mark">
+          <img src="assets/logo.jpg" alt="Logo" style="width:24px;height:24px;object-fit:contain;">
+        </div>
+        <span class="lfp-mobile-brand-name">LeaseFlow</span>
+      </div>
+
+      <div class="lfp-eyebrow">Property Management</div>
+      <h1 class="lfp-title">Welcome back</h1>
+      <p class="lfp-sub">Sign in to access your dashboard</p>
+
+      <div class="login-tabs">
+        <button class="tab-btn active" data-tab="tenant">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd"/></svg>
+          Tenant
+        </button>
+        <button class="tab-btn" data-tab="admin">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M18 8a6 6 0 01-7.743 5.743L10 14l-1 1-1 1H6v2H2v-4l4.257-4.257A6 6 0 1118 8zm-6-4a1 1 0 100 2 2 2 0 012 2 1 1 0 102 0 4 4 0 00-4-4z" clip-rule="evenodd"/></svg>
+          Admin
+        </button>
+      </div>
+
+      <form id="tenantLoginForm" class="login-form active">
+        <div class="lf-field">
+          <label>Room Number</label>
+          <div class="lf-input-wrap">
+            <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"/></svg>
+            <input type="text" id="tRoom" placeholder="e.g. 101" required autocomplete="off">
+          </div>
+        </div>
+        <div class="lf-field">
+          <label>Full Name</label>
+          <div class="lf-input-wrap">
+            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd"/></svg>
+            <input type="text" id="tName" placeholder="Your full name" required autocomplete="off">
+          </div>
+        </div>
+        <button type="submit" class="btn-login">
+          Access Portal
+          <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+        </button>
+      </form>
+
+      <form id="adminLoginForm" class="login-form">
+        <div class="lf-field">
+          <label>Username</label>
+          <div class="lf-input-wrap">
+            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-6-3a2 2 0 11-4 0 2 2 0 014 0zm-2 4a5 5 0 00-4.546 2.916A5.986 5.986 0 0010 16a5.986 5.986 0 004.546-2.084A5 5 0 0010 11z" clip-rule="evenodd"/></svg>
+            <input type="text" id="aUser" placeholder="admin" required autocomplete="off">
+          </div>
+        </div>
+        <div class="lf-field">
+          <label>Password</label>
+          <div class="lf-input-wrap">
+            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5 9V7a5 5 0 0110 0v2a2 2 0 012 2v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5a2 2 0 012-2zm8-2v2H7V7a3 3 0 016 0z" clip-rule="evenodd"/></svg>
+            <input type="password" id="aPass" placeholder="••••••••" required>
+          </div>
+        </div>
+        <button type="submit" class="btn-login">
+          Sign In
+          <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+        </button>
+        <div class="login-hint">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/></svg>
+          Default: <code>admin</code> / <code>admin123</code>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- TENANT PORTAL -->
+<div id="tenantPortal" class="hidden">
+  <nav class="tenant-nav">
+
+    <!-- ✅ LOGO LOCATION 3: Tenant portal navbar -->
+    <div class="nav-brand">
+      <div class="brand-mark">
+        <img src="assets/logo.jpg" alt="Logo" style="width:24px;height:24px;object-fit:contain;">
+      </div>
+      <span class="nav-brand-name">LeaseFlow</span>
+    </div>
+
+    <div class="nav-right">
+      <span id="tNavName" class="nav-username"></span>
+      <button onclick="logout()" class="btn btn-outline btn-sm">
+        <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm10.293 9.293a1 1 0 001.414 1.414l3-3a1 1 0 000-1.414l-3-3a1 1 0 10-1.414 1.414L14.586 9H7a1 1 0 100 2h7.586l-1.293 1.293z" clip-rule="evenodd"/></svg>
+        Logout
+      </button>
+    </div>
+  </nav>
+
+  <div class="tp-body">
+    <div class="tp-hero">
+      <h1>Hello, <span id="tHeroName"></span></h1>
+      <p class="tp-hero-sub">
+        <span style="background:var(--accent-bg);color:var(--accent);padding:3px 12px;border-radius:20px;font-weight:700;font-size:.85rem">Room <span id="tHeroRoom"></span></span>
+      </p>
+    </div>
+    <div class="tp-grid">
+      <div class="tp-card balance-card">
+        <div class="bc-label">Outstanding Balance</div>
+        <div class="bc-amount" id="tBalance">&#8369;0</div>
+        <div id="tStatusBadge"></div>
+      </div>
+      <div class="tp-card">
+        <div class="tp-card-title">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></svg>
+          Rental Details
+        </div>
+        <div class="info-rows">
+          <div class="info-row"><span>Monthly Rent</span><strong id="tRent">—</strong></div>
+          <div class="info-row"><span>Due Date</span><strong id="tDue">—</strong></div>
+          <div class="info-row"><span>Move-in Date</span><strong id="tMoveIn">—</strong></div>
+          <div class="info-row"><span>Contact</span><strong id="tContact">—</strong></div>
+        </div>
+      </div>
+      <div id="tAlertCard" class="alert-card hidden">
+        <div class="alert-card-ico"></div>
+        <div><div class="alert-card-title"></div><div class="alert-card-msg"></div></div>
+      </div>
+      <div class="tp-card pay-card">
+        <div class="tp-card-title">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 00-2 2v1h16V6a2 2 0 00-2-2H4z"/><path fill-rule="evenodd" d="M18 9H2v5a2 2 0 002 2h12a2 2 0 002-2V9zM4 13a1 1 0 011-1h1a1 1 0 110 2H5a1 1 0 01-1-1zm5-1a1 1 0 100 2h1a1 1 0 100-2H9z" clip-rule="evenodd"/></svg>
+          Make a Payment
+        </div>
+        <form id="tenantPayForm">
+          <div class="form-field"><label>Amount (&#8369;)</label><input type="number" id="tPayAmount" min="1" step="0.01" placeholder="0.00" required></div>
+          <div class="form-field">
+            <label>Method</label>
+            <select id="tPayMethod"><option>Cash</option><option>GCash</option><option>Bank Transfer</option><option>PayMaya</option><option>Check</option><option>Other</option></select>
+          </div>
+          <div class="form-field"><label>Notes <em>(optional)</em></label><textarea id="tPayNotes" rows="2" placeholder="Transaction ID, reference..."></textarea></div>
+          <button type="submit" class="btn-pay">Submit Payment</button>
+        </form>
+      </div>
+      <div class="tp-card tp-grid full">
+        <div class="tp-card-title">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></svg>
+          Payment History
+        </div>
+        <div id="tPayHistory" class="pay-hist-list"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ADMIN PORTAL -->
+<div id="adminPortal" class="admin-layout hidden">
+  <aside class="sidebar" id="sidebar">
+
+    <!-- ✅ LOGO LOCATION 4: Admin sidebar -->
+    <div class="sb-brand">
+      <div class="brand-mark">
+        <img src="assets/logo.jpg" alt="Logo" style="width:24px;height:24px;object-fit:contain;">
+      </div>
+      <span class="sb-brand-name">LeaseFlow</span>
+    </div>
+
+    <nav class="sb-nav">
+      <div class="sb-section-label">Main</div>
+      <button class="nav-item active" data-page="dashboard">
+        <svg viewBox="0 0 20 20" fill="currentColor"><path d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z"/></svg>
+        Dashboard
+      </button>
+      <button class="nav-item" data-page="tenants">
+        <svg viewBox="0 0 20 20" fill="currentColor"><path d="M9 6a3 3 0 11-6 0 3 3 0 016 0zM17 6a3 3 0 11-6 0 3 3 0 016 0zM12.93 17c.046-.327.07-.66.07-1a6.97 6.97 0 00-1.5-4.33A5 5 0 0119 16v1h-6.07zM6 11a5 5 0 015 5v1H1v-1a5 5 0 015-5z"/></svg>
+        Tenants
+        <span class="nav-count" id="tenantNavCount">0</span>
+      </button>
+      <button class="nav-item" data-page="payments">
+        <svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 00-2 2v1h16V6a2 2 0 00-2-2H4z"/><path fill-rule="evenodd" d="M18 9H2v5a2 2 0 002 2h12a2 2 0 002-2V9zM4 13a1 1 0 011-1h1a1 1 0 110 2H5a1 1 0 01-1-1zm5-1a1 1 0 100 2h1a1 1 0 100-2H9z" clip-rule="evenodd"/></svg>
+        Payments
+      </button>
+      <button class="nav-item" data-page="reports">
+        <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 000 2v8a2 2 0 002 2h2.586l-1.293 1.293a1 1 0 101.414 1.414L10 15.414l2.293 2.293a1 1 0 001.414-1.414L12.414 15H15a2 2 0 002-2V5a1 1 0 100-2H3zm11 4a1 1 0 10-2 0v4a1 1 0 102 0V7zm-3 1a1 1 0 10-2 0v3a1 1 0 102 0V8zM8 9a1 1 0 00-2 0v2a1 1 0 102 0V9z" clip-rule="evenodd"/></svg>
+        Reports
+      </button>
+    </nav>
+
+    <div class="sb-footer">
+      <div class="sb-user">
+        <div class="sb-avatar" id="sbUserInitial">A</div>
+        <div><div class="sb-uname" id="sbUserName">Administrator</div><div class="sb-urole">Property Manager</div></div>
+      </div>
+      <button onclick="logout()" class="btn-sb-logout">
+        <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm10.293 9.293a1 1 0 001.414 1.414l3-3a1 1 0 000-1.414l-3-3a1 1 0 10-1.414 1.414L14.586 9H7a1 1 0 100 2h7.586l-1.293 1.293z" clip-rule="evenodd"/></svg>
+        Logout
+      </button>
+    </div>
+  </aside>
+
+  <main class="admin-main">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="mob-menu-btn" id="mobMenuBtn">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 5a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 10a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 15a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z" clip-rule="evenodd"/></svg>
+        </button>
+        <h1 class="topbar-title" id="pageTitle">Dashboard</h1>
+      </div>
+      <div class="topbar-right">
+        <div id="topbarSearch" class="search-box">
+          <svg class="ico" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8zM2 8a6 6 0 1110.89 3.476l4.817 4.817a1 1 0 01-1.414 1.414l-4.816-4.816A6 6 0 012 8z" clip-rule="evenodd"/></svg>
+          <input type="text" id="searchInput" placeholder="Search tenants..." autocomplete="off">
+        </div>
+        <button class="notif-btn" id="alertBell">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 2a6 6 0 00-6 6v3.586l-.707.707A1 1 0 004 14h12a1 1 0 00.707-1.707L16 11.586V8a6 6 0 00-6-6zM10 18a3 3 0 01-3-3h6a3 3 0 01-3 3z"/></svg>
+          <span class="notif-dot hidden" id="bellDot"></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="admin-content">
+
+      <!-- DASHBOARD PAGE -->
+      <div id="dashboardPage" class="admin-page active">
+        <div class="stats-grid">
+          <div class="stat-card" data-c="blue">
+            <div class="stat-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M9 6a3 3 0 11-6 0 3 3 0 016 0zM17 6a3 3 0 11-6 0 3 3 0 016 0zM12.93 17c.046-.327.07-.66.07-1a6.97 6.97 0 00-1.5-4.33A5 5 0 0119 16v1h-6.07zM6 11a5 5 0 015 5v1H1v-1a5 5 0 015-5z"/></svg></div>
+            <div class="stat-val" id="sTotalTenants">0</div>
+            <div class="stat-lbl">Total Tenants</div>
+            <div class="stat-sub" id="sNewMonth">+0 this month</div>
+          </div>
+          <div class="stat-card" data-c="green">
+            <div class="stat-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg></div>
+            <div class="stat-val" id="sPaidCount">0</div>
+            <div class="stat-lbl">Paid</div>
+            <div class="stat-sub" id="sOccupancy">0% paid this cycle</div>
+          </div>
+          <div class="stat-card" data-c="amber">
+            <div class="stat-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M8.433 7.418c.155-.103.346-.196.567-.267v1.698a2.305 2.305 0 01-.567-.267C8.07 8.34 8 8.114 8 8c0-.114.07-.34.433-.582zM11 12.849v-1.698c.22.071.412.164.567.267.364.243.433.468.433.582 0 .114-.07.34-.433.582a2.305 2.305 0 01-.567.267z"/><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-13a1 1 0 10-2 0v.092a4.535 4.535 0 00-1.676.662C6.602 6.234 6 7.009 6 8c0 .99.602 1.765 1.324 2.246.48.32 1.054.545 1.676.662v1.941c-.391-.127-.68-.317-.843-.504a1 1 0 10-1.51 1.31c.562.649 1.413 1.076 2.353 1.253V15a1 1 0 102 0v-.092a4.535 4.535 0 001.676-.662C13.398 13.766 14 12.991 14 12c0-.99-.602-1.765-1.324-2.246A4.535 4.535 0 0011 9.092V7.151c.391.127.68.317.843.504a1 1 0 101.511-1.31c-.563-.649-1.413-1.076-2.354-1.253V5z" clip-rule="evenodd"/></svg></div>
+            <div class="stat-val" id="sMonthly">&#8369;0</div>
+            <div class="stat-lbl">Monthly Revenue</div>
+            <div class="stat-sub">Expected income</div>
+          </div>
+          <div class="stat-card" data-c="red">
+            <div class="stat-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg></div>
+            <div class="stat-val" id="sUnpaid">&#8369;0</div>
+            <div class="stat-lbl">Unpaid Balance</div>
+            <div class="stat-sub" id="sUnpaidCount">0 pending</div>
+          </div>
+        </div>
+        <div class="dash-grid">
+          <div class="panel">
+            <div class="panel-head"><h3>Recent Tenants</h3><button class="btn btn-ghost btn-sm" onclick="goPage('tenants')">View all</button></div>
+            <table class="data-table">
+              <thead><tr><th>Tenant</th><th>Room</th><th>Status</th></tr></thead>
+              <tbody id="recentTenantsTbody"></tbody>
+            </table>
+          </div>
+          <div class="panel">
+            <div class="panel-head"><h3>Payment Alerts</h3></div>
+            <div id="alertsWrap"></div>
+          </div>
+        </div>
+        <div class="panel" style="margin-top:16px">
+          <div class="panel-head"><h3>Recent Activity</h3></div>
+          <div id="activityWrap"></div>
+        </div>
+      </div>
+
+      <!-- TENANTS PAGE -->
+      <div id="tenantsPage" class="admin-page">
+        <div class="page-toolbar">
+          <div class="toolbar-left">
+            <button class="btn btn-primary" onclick="openTenantModal()">
+              <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 3a1 1 0 011 1v5h5a1 1 0 110 2h-5v5a1 1 0 11-2 0v-5H4a1 1 0 110-2h5V4a1 1 0 011-1z" clip-rule="evenodd"/></svg>
+              Add Tenant
+            </button>
+            <button class="btn btn-outline" onclick="runMonthlyBilling()">
+              <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></svg>
+              Monthly Billing
+            </button>
+            <span id="tenantResultCount" class="result-count"></span>
+          </div>
+          <div class="toolbar-right">
+            <select id="statusFilter" class="filter-select">
+              <option value="all">All Status</option>
+              <option value="paid">Paid</option>
+              <option value="unpaid">Unpaid</option>
+              <option value="overdue">Overdue</option>
+            </select>
+            <select id="sortFilter" class="filter-select">
+              <option value="name">Sort: Name</option>
+              <option value="room">Sort: Room</option>
+              <option value="balance">Sort: Balance</option>
+              <option value="rent">Sort: Rent</option>
+              <option value="duedate">Sort: Due Day</option>
+              <option value="movein">Sort: Move-in</option>
+            </select>
+            <button class="btn btn-outline" id="advFilterBtn">
+              <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 011-1h12a1 1 0 011 1v3a1 1 0 01-.293.707L12 11.414V15a1 1 0 01-.293.707l-2 2A1 1 0 018 17v-5.586L3.293 6.707A1 1 0 013 6V3z" clip-rule="evenodd"/></svg>
+              Filters
+            </button>
+          </div>
+        </div>
+        <div id="advFilterPanel" class="adv-filters hidden">
+          <div class="adv-filter-grid">
+            <div class="form-field"><label>Min Rent (&#8369;)</label><input type="number" id="fMinRent" placeholder="e.g. 5000" min="0"></div>
+            <div class="form-field"><label>Max Rent (&#8369;)</label><input type="number" id="fMaxRent" placeholder="e.g. 15000" min="0"></div>
+            <div class="form-field"><label>Due Day From</label><input type="number" id="fDueFrom" placeholder="1" min="1" max="31"></div>
+            <div class="form-field"><label>Due Day To</label><input type="number" id="fDueTo" placeholder="31" min="1" max="31"></div>
+          </div>
+          <div style="display:flex;gap:10px;margin-top:4px">
+            <button class="btn btn-primary" id="applyAdvFilters">Apply Filters</button>
+            <button class="btn btn-outline" id="clearAdvFilters">Clear</button>
+          </div>
+        </div>
+        <div id="tenantsGrid" class="tenants-grid"></div>
+      </div>
+
+      <!-- PAYMENTS PAGE -->
+      <div id="paymentsPage" class="admin-page">
+        <div class="pay-summary">
+          <div class="psum-item">
+            <div class="psum-label">Total Collected</div>
+            <div class="psum-val" id="payTotalAmount">&#8369;0</div>
+          </div>
+          <div class="psum-item">
+            <div class="psum-label">Transactions</div>
+            <div class="psum-val" id="payTotalCount">0</div>
+          </div>
+          <div class="psum-methods" id="payMethodSummary"></div>
+        </div>
+        <div class="panel">
+          <div class="panel-head">
+            <h3>Payment History</h3>
+            <div class="panel-head-actions">
+              <div class="search-box">
+                <svg class="ico" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8zM2 8a6 6 0 1110.89 3.476l4.817 4.817a1 1 0 01-1.414 1.414l-4.816-4.816A6 6 0 012 8z" clip-rule="evenodd"/></svg>
+                <input type="text" id="paySearchInput" placeholder="Search tenant or room..." autocomplete="off">
+              </div>
+              <input type="month" id="monthFilter" class="filter-select">
+              <button class="btn btn-outline btn-sm" onclick="exportCSV()">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+                CSV
+              </button>
+              <button class="btn btn-primary btn-sm" onclick="openPaymentModal()">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 3a1 1 0 011 1v5h5a1 1 0 110 2h-5v5a1 1 0 11-2 0v-5H4a1 1 0 110-2h5V4a1 1 0 011-1z" clip-rule="evenodd"/></svg>
+                Add Payment
+              </button>
+            </div>
+          </div>
+          <div style="overflow-x:auto">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Date</th><th>Tenant</th><th>Room</th><th>Amount</th>
+                  <th>Method</th><th>Due Status</th><th>Source</th><th>Receipt</th>
+                </tr>
+              </thead>
+              <tbody id="paymentsTbody">
+                <tr><td colspan="8" class="empty-cell">No payment records</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- REPORTS PAGE -->
+      <div id="reportsPage" class="admin-page">
+        <div style="display:flex;justify-content:flex-end;margin-bottom:16px">
+          <button class="btn btn-primary" onclick="exportReportPDF()">
+            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5 4v3H4a2 2 0 00-2 2v3a2 2 0 002 2h1v2a2 2 0 002 2h6a2 2 0 002-2v-2h1a2 2 0 002-2V9a2 2 0 00-2-2h-1V4a2 2 0 00-2-2H7a2 2 0 00-2 2zm8 0H7v3h6V4zm0 8H7v4h6v-4z" clip-rule="evenodd"/></svg>
+            Export PDF Report
+          </button>
+        </div>
+        <div class="reports-grid">
+          <div class="panel">
+            <div class="panel-head"><h3>Financial Summary</h3></div>
+            <div class="fin-row"><span>Expected Income</span><strong id="rExpected">&#8369;0</strong></div>
+            <div class="fin-row"><span>Collected</span><strong class="text-green" id="rCollected">&#8369;0</strong></div>
+            <div class="fin-row"><span>Pending</span><strong class="text-red" id="rPending">&#8369;0</strong></div>
+            <div class="fin-row accent"><span>Collection Rate</span><strong id="rRate">0%</strong></div>
+          </div>
+          <div class="panel">
+            <div class="panel-head"><h3>Occupancy Overview</h3></div>
+            <div class="occ-cards">
+              <div class="occ-card green">
+                <div class="occ-num" id="rPaidCount">0</div>
+                <div class="occ-lbl">Paid</div>
+              </div>
+              <div class="occ-card amber">
+                <div class="occ-num" id="rUnpaidCount">0</div>
+                <div class="occ-lbl">Unpaid</div>
+              </div>
+              <div class="occ-card red">
+                <div class="occ-num" id="rOverdueCount">0</div>
+                <div class="occ-lbl">Overdue</div>
+              </div>
+            </div>
+          </div>
+          <div class="panel">
+            <div class="panel-head"><h3>Payment Methods</h3></div>
+            <div id="methodsWrap"></div>
+          </div>
+          <div class="panel">
+            <div class="panel-head"><h3>Top Paying Tenants</h3></div>
+            <div id="topTenantsWrap"></div>
+          </div>
+          <div class="panel full">
+            <div class="panel-head"><h3>Monthly Collections</h3></div>
+            <div id="monthlyChartWrap" style="padding:16px 20px;min-height:160px"></div>
+          </div>
+          <div class="panel full">
+            <div class="panel-head"><h3>Year-over-Year Comparison</h3></div>
+            <div id="yoyChartWrap"></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+</div>
+
+<!-- TENANT MODAL -->
+<div id="tenantModal" class="modal-overlay hidden">
+  <div class="modal">
+    <div class="modal-head">
+      <h2 id="tenantModalTitle">Add Tenant</h2>
+      <button class="modal-close" onclick="closeTenantModal()"><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+    </div>
+    <form id="tenantForm" class="modal-body">
+      <input type="hidden" id="tFormId">
+      <div class="form-grid-2">
+        <div class="form-field"><label>Full Name *</label><input type="text" id="tFormName" required placeholder="e.g. Maria Santos"></div>
+        <div class="form-field"><label>Room Number *</label><input type="text" id="tFormRoom" required placeholder="e.g. 101"></div>
+        <div class="form-field"><label>Contact Number</label><input type="tel" id="tFormContact" placeholder="+63 9XX XXX XXXX"></div>
+        <div class="form-field"><label>Email</label><input type="email" id="tFormEmail" placeholder="tenant@email.com"></div>
+        <div class="form-field"><label>Monthly Rent (&#8369;) *</label><input type="number" id="tFormRent" required min="1" placeholder="8000"></div>
+        <div class="form-field"><label>Due Day *</label><select id="tFormDueDay" required><option value="">Select day</option></select></div>
+        <div class="form-field"><label>Move-in Date *</label><input type="date" id="tFormMoveIn" required></div>
+      </div>
+      <div class="form-field"><label>Notes</label><textarea id="tFormNotes" rows="2" placeholder="Any additional information..."></textarea></div>
+      <div class="modal-foot">
+        <button type="button" class="btn btn-outline" onclick="closeTenantModal()">Cancel</button>
+        <button type="submit" class="btn btn-primary" id="tFormSubmit">Add Tenant</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- PAYMENT MODAL -->
+<div id="paymentModal" class="modal-overlay hidden">
+  <div class="modal modal-sm">
+    <div class="modal-head">
+      <h2>Record Payment</h2>
+      <button class="modal-close" onclick="closePaymentModal()"><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+    </div>
+    <form id="paymentForm" class="modal-body">
+      <input type="hidden" id="pFormTenantId">
+      <div class="form-field" id="pTenantSelectWrap">
+        <label>Tenant *</label>
+        <select id="pTenantSelect"><option value="">— Select tenant —</option></select>
+      </div>
+      <div class="pay-info-box" id="pInfoBox" style="display:none">
+        <div class="pib-row"><span>Tenant</span><strong id="pInfoName">—</strong></div>
+        <div class="pib-row"><span>Room</span><strong id="pInfoRoom">—</strong></div>
+        <div class="pib-row"><span>Balance</span><strong id="pInfoBalance" class="text-red">—</strong></div>
+        <div class="pib-row"><span>Due Date</span><strong id="pInfoDue">—</strong></div>
+      </div>
+      <div class="form-field"><label>Amount (&#8369;) *</label><input type="number" id="pAmount" required min="1" step="0.01" placeholder="0.00"></div>
+      <div class="form-grid-2">
+        <div class="form-field"><label>Date *</label><input type="date" id="pDate" required></div>
+        <div class="form-field"><label>Method</label><select id="pMethod"><option>Cash</option><option>GCash</option><option>Bank Transfer</option><option>PayMaya</option><option>Check</option><option>Other</option></select></div>
+      </div>
+      <div class="form-field"><label>Notes</label><textarea id="pNotes" rows="2" placeholder="Receipt #, reference..."></textarea></div>
+      <div class="modal-foot">
+        <button type="button" class="btn btn-outline" onclick="closePaymentModal()">Cancel</button>
+        <button type="submit" class="btn btn-primary">Record Payment</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div id="toastContainer" class="toast-container"></div>
+<div id="loadingOverlay" class="loading-overlay hidden"><div class="spinner"></div></div>
+<div id="sidebarOverlay" class="sidebar-overlay"></div>
+<script src="js/app.js"></script>
+</body>
+</html>
